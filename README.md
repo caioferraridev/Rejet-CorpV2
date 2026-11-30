@@ -1,32 +1,58 @@
-# React + TypeScript + Vite
+# Desafio 13 — Autenticação com Flask e SQLite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+API didática para cadastrar usuários e autenticar por e-mail e senha. A implementação está na pasta `desafio 13/`.
 
-Currently, two official plugins are available:
+## Integrantes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Integrante 1: preencher nome
+- Integrante 2: preencher nome
 
-## React Compiler
+## Requisitos e execução
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+É necessário ter Python 3.10 ou superior. No PowerShell:
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```powershell
+cd "desafio 13"
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+py -m pip install -r requirements.txt
+py app.py
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+A API fica disponível em `http://127.0.0.1:5000`. O arquivo `usuarios.db` e a tabela `usuarios` são criados automaticamente ao iniciar a aplicação. O SQLite já faz parte do Python; não instale `sqlite3` pelo pip.
+
+## Endpoints
+
+### `POST /cadastro`
+
+Recebe JSON com `nome`, `email` e `senha`:
+
+```json
+{"nome": "Maria", "email": "maria@email.com", "senha": "123456"}
+```
+
+Retornos: `201` em caso de cadastro; `400` se o JSON/campos obrigatórios forem inválidos; `409` se o e-mail já estiver cadastrado.
+
+### `POST /login`
+
+Recebe JSON com `email` e `senha`:
+
+```json
+{"email": "maria@email.com", "senha": "123456"}
+```
+
+Retornos: `200` para credenciais corretas; `400` se faltarem dados; `401` para e-mail ou senha inválidos.
+
+## Segurança e banco
+
+A senha não é armazenada em texto puro. `generate_password_hash()` cria o hash antes da gravação e `check_password_hash()` compara a senha informada no login. A coluna `email` possui restrição `UNIQUE`, e as consultas usam parâmetros SQL.
+
+Para conferir o hash, abra `desafio 13/usuarios.db` com uma extensão visualizadora de SQLite e consulte a tabela `usuarios`. Faça capturas do cadastro (`201`), do banco exibindo `senha_hash`, do login correto (`200`) e do login incorreto (`401`) para anexar à entrega. Use os dados de demonstração pedidos pelo roteiro e evite incluir senhas reais.
+
+## Testes automatizados extras
+
+Além dos testes manuais exigidos no Bruno, há testes Pytest para os quatro cenários. Execute na pasta `desafio 13`:
+
+```powershell
+py -m pytest -v
+```

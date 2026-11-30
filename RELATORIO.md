@@ -2,8 +2,8 @@
 
 > Documento para análise de continuidade. Este relatório descreve o que já foi feito,
 > a arquitetura atual, problemas encontrados na revisão de código e um roadmap
-> priorizado para terminar o projeto. Você (modelo de IA) pode usar este arquivo
-> como contexto para corrigir bugs, implementar melhorias e concluir pendências.
+> priorizado para terminar o projeto. O documento serve como referência para
+> manutenção, correção de bugs, melhorias e acompanhamento de pendências.
 
 ---
 

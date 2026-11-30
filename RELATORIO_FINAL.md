@@ -1,7 +1,6 @@
 # Relatório Final — Rejet Corp V2
 
 **Data:** 17/08/2026
-**Autor:** opencode (big-pickle)
 
 ---
 
