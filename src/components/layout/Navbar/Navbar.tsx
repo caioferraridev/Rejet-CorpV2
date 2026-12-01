@@ -25,7 +25,7 @@ export default function Navbar({
             </span>
 
             <span className="logo-subtitle">
-              Economia Circular B2B
+              Logística Reversa B2B
             </span>
           </div>
 

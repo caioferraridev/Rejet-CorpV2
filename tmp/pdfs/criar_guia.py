@@ -9,8 +9,8 @@ pages=[
 ("Abertura sugerida","Nosso projeto se chama REJET-CORP. Desenvolvemos uma plataforma web para facilitar a logística reversa de materiais entre indústrias, conectando empresas que possuem materiais disponíveis com organizações interessadas em comprá-los ou recebê-los por doação."),
 ("Identificação","Título: Desenvolvimento de uma plataforma web para a Logística Reversa de materiais entre indústrias.\nInstituição: Etec Rodrigues de Abreu.\nCurso: Técnico em Informática para Internet.\nOrientadora: Ana Paula Zaniboni Barreto."),
 ("Autores","Caio Eduardo Miranda Ferrari; Eduardo Ataíde; Guilherme Silva Lacerda; Leonardo Tozato; Maria Eduarda Silva de Souza."),
-("Problema e objetivo","Empresas podem ter dificuldade para encontrar interessados em materiais que deixaram de utilizar. O REJET-CORP centraliza anúncios e comunicação para facilitar oportunidades de reaproveitamento e incentivar a economia circular."),
-("Conceitos para lembrar","Logística reversa: retorno de materiais ao ciclo produtivo ou a uma destinação adequada.\nEconomia circular: manutenção de materiais em uso por meio do reaproveitamento.\nB2B: relação comercial entre empresas.")]),
+("Problema e objetivo","Empresas podem ter dificuldade para encontrar interessados em materiais que deixaram de utilizar. O REJET-CORP centraliza anúncios e comunicação para facilitar oportunidades de reaproveitamento e incentivar a Logística Reversa."),
+("Conceitos para lembrar","Logística reversa: retorno de materiais ao ciclo produtivo ou a uma destinação adequada.\nLogística Reversa: manutenção de materiais em uso por meio do reaproveitamento.\nB2B: relação comercial entre empresas.")]),
 ("Como apresentar o funcionamento",[
 ("Fluxo principal","1. A empresa cria uma conta e acessa a plataforma.\n2. Preenche seu perfil e publica um anúncio.\n3. Outra empresa pesquisa materiais e consulta os detalhes.\n4. Demonstra interesse e conversa com a anunciante.\n5. As partes acompanham a negociação e combinam retirada ou entrega."),
 ("Acesso e empresas","Cadastro, login, recuperação de senha, perfil empresarial, contato, endereço e localização."),
@@ -38,7 +38,7 @@ pages=[
 ("Qual é a função do Supabase?","Fornecer banco PostgreSQL, autenticação, armazenamento de arquivos e recursos de atualização em tempo real utilizados pela aplicação."),
 ("Como ocorre o cadastro?","O Supabase Auth cria a conta de acesso. O sistema utiliza o identificador da conta para gravar o perfil da empresa em companies. A confirmação por e-mail e o login precisam ser verificados juntos no teste completo."),
 ("Situação verificada em 17/11/2026","Esquema criado e conferido no novo Supabase; frontend local configurado; endpoint de autenticação acessível e cadastro por e-mail habilitado; compilação aprovada. Lint sem erros, com oito avisos. Permanecem pendentes os testes completos de cadastro com confirmação de e-mail, demais fluxos e deploy. A auditoria completa segue em andamento."),
-("Encerramento sugerido","Com o REJET-CORP, buscamos aproximar indústrias e facilitar o reaproveitamento de materiais por meio de uma plataforma que reúne anúncios, comunicação e acompanhamento de negociações, contribuindo para práticas de economia circular."),
+("Encerramento sugerido","Com o REJET-CORP, buscamos aproximar indústrias e facilitar o reaproveitamento de materiais por meio de uma plataforma que reúne anúncios, comunicação e acompanhamento de negociações, contribuindo para práticas de Logística Reversa."),
 ("Divisão sugerida entre os cinco integrantes","1. Contexto e objetivo. 2. Funcionalidades e demonstração. 3. Tecnologias e arquitetura. 4. Banco e segurança. 5. Resultados, limitações e encerramento. A equipe pode adaptar a divisão ao tempo disponível.")])]
 c=canvas.Canvas(str(out),pagesize=(595.28,841.89))
 c.setTitle("REJET-CORP | Guia de apoio à apresentação")

@@ -6,7 +6,7 @@
 
 ## Resumo
 
-Implementação e conclusão das fases 6–14 do projeto Rejet Corp V2, um marketplace B2B de economia circular. Todas as fases foram finalizadas com `npm run build` e `npm run lint` passando sem erros.
+Implementação e conclusão das fases 6–14 do projeto Rejet Corp V2, um marketplace B2B de Logística Reversa. Todas as fases foram finalizadas com `npm run build` e `npm run lint` passando sem erros.
 
 ---
 

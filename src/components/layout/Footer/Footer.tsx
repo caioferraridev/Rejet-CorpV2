@@ -22,7 +22,7 @@ export default function Footer() {
           <p>
             Plataforma B2B voltada à comercialização inteligente de restos
             produtivos, promovendo sustentabilidade, clareza operacional e
-            economia circular.
+            Logística Reversa.
           </p>
         </div>
 

@@ -9,7 +9,7 @@
 
 ## 1. VISÃO GERAL DO PROJETO
 
-**Rejet Corp** é um marketplace B2B de **economia circular**: empresas compram e
+**Rejet Corp** é um marketplace B2B de **Logística Reversa**: empresas compram e
 vendem restos produtivos, sucatas e materiais recicláveis entre si. A plataforma
 inclui cadastro de produtos, busca/filtros, favoritos, negociação (interesse →
 em negociação → aceito → finalizado), chat entre empresas, notificações,

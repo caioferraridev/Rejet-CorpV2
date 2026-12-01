@@ -33,7 +33,7 @@ export default function About() {
         <article className={styles["about-card"]}>
           <FiRefreshCw />
 
-          <h3>Economia circular</h3>
+          <h3>Logística Reversa</h3>
 
           <p>
             Incentivamos o reaproveitamento de materiais e a circulação

@@ -300,7 +300,7 @@ export default function PerfilPage() {
             label="Sobre a empresa"
             name="description"
             rows={4}
-            placeholder="Conte mais sobre sua empresa e sua atuação na economia circular."
+            placeholder="Conte mais sobre sua empresa e sua atuação na Logística Reversa."
             value={form.description}
             onChange={(event) => update("description", event.target.value)}
           />

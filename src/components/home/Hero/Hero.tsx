@@ -35,7 +35,7 @@ export default function Hero({
         <div className={styles["hero-points"]}>
           <div className={styles["hero-point"]}>
             <FiCheckCircle />
-            <span>Foco em economia circular</span>
+            <span>Foco em Logística Reversa</span>
           </div>
 
           <div className={styles["hero-point"]}>
